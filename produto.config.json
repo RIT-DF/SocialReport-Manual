@@ -4,8 +4,7 @@
   "dominio": "docs.socialreport.rit.org.br",
   "inicial": "S",
   "logo": {
-    "horizontal": "/assets/img/marca/socialreport-logo.svg",
-    "horizontalEscuro": "/assets/img/marca/socialreport-logo-fundo-escuro.svg"
+    "horizontal": "/assets/img/marca/socialreport-logo.svg"
   },
   "favicon": "/assets/img/marca/favicon.svg",
   "cores": {
