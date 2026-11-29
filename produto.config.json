@@ -1,0 +1,184 @@
+{
+  "nome": "SocialReport",
+  "descricao": "Manual do usuário do SocialReport — relatório mensal das redes sociais e do site de uma organização, para quem produz o relatório, quem o recebe e quem administra o sistema.",
+  "dominio": "docs.socialreport.rit.org.br",
+  "inicial": "S",
+  "logo": {
+    "horizontal": "/assets/img/marca/socialreport-logo.svg",
+    "horizontalEscuro": "/assets/img/marca/socialreport-logo-fundo-escuro.svg"
+  },
+  "favicon": "/assets/img/marca/favicon.svg",
+  "cores": {
+    "marca": "#0f4855",
+    "destaque": "#1b6575",
+    "tinta": "#1e293b"
+  },
+  "copyright": "© 2026 RIT — Rede de Inovação e Transformação. SocialReport desenvolvido pela V3RTECH.",
+  "suporte": {
+    "rotulo": "Falar com o suporte",
+    "texto": "Dúvida sobre este manual ou sobre o SocialReport? Fale com o suporte da RIT. A dúvida vira melhoria neste manual.",
+    "url": "mailto:suporte@rit.org.br?subject=SocialReport%3A%20d%C3%BAvida%20sobre%20o%20manual",
+    "feedback": "mailto:suporte@rit.org.br?subject=Manual%20SocialReport%3A%20{titulo}&body=P%C3%A1gina%3A%20{url}%0A%0AO%20que%20faltou%3A%20"
+  },
+  "textoBusca": "Procure pelo que você quer fazer ou entender — “ler da Meta”, “seguidores”, “cópia de segurança”.",
+  "papeis": [
+    {
+      "id": "analista",
+      "nome": "Produzo relatórios",
+      "descricao": "Equipe de mídias sociais: cria o mês, importa ou lê os números, revisa e emite o relatório.",
+      "icone": "pessoa",
+      "rotuloCaminho": "Ver o caminho de quem produz o relatório",
+      "inicio": "mes-do-analista"
+    },
+    {
+      "id": "leitor",
+      "nome": "Leio relatórios",
+      "descricao": "Diretoria, coordenação e parceiros: entender cada página do relatório sem tirar conclusão errada.",
+      "icone": "livro",
+      "rotuloCaminho": "Ver o caminho de quem lê o relatório",
+      "inicio": "como-ler-o-relatorio"
+    },
+    {
+      "id": "administrador",
+      "nome": "Administro",
+      "descricao": "Super-administrador: contas da equipe, clientes, ligações com Meta, YouTube e LinkedIn, cópias de segurança.",
+      "icone": "engrenagem",
+      "rotuloCaminho": "Ver o caminho de quem administra",
+      "inicio": "administracao"
+    }
+  ],
+  "temas": [
+    {
+      "id": "comecar",
+      "nome": "Começar",
+      "secao": "comecar"
+    },
+    {
+      "id": "mes-do-analista",
+      "nome": "O mês do analista",
+      "descricao": "Criar o mês, importar ou ler os números, revisar e emitir o relatório.",
+      "secao": "temas"
+    },
+    {
+      "id": "como-ler",
+      "nome": "Como ler o seu relatório",
+      "descricao": "Página a página, o que cada número quer dizer e as leituras erradas mais comuns.",
+      "secao": "temas"
+    },
+    {
+      "id": "site-plugin",
+      "nome": "O site do cliente e o plugin",
+      "descricao": "Medir o site do cliente com o plugin V3RAnalytics.",
+      "secao": "temas"
+    },
+    {
+      "id": "administracao",
+      "nome": "Administração",
+      "descricao": "Equipe, clientes, ligações com as redes e cópias de segurança.",
+      "secao": "temas"
+    },
+    {
+      "id": "consulta",
+      "nome": "Consulta",
+      "secao": "consulta"
+    },
+    {
+      "id": "legal",
+      "nome": "Legal",
+      "secao": "consulta"
+    },
+    {
+      "id": "versoes-anteriores",
+      "nome": "Versões anteriores dos textos legais",
+      "descricao": "Versões arquivadas da Política de Privacidade e dos Termos de Uso.",
+      "secao": "consulta",
+      "plano": false
+    }
+  ],
+  "primeirosPassos": [
+    "por-que-medir",
+    "mes-do-analista",
+    "como-ler-o-relatorio"
+  ],
+  "maisProcurados": [
+    "mes-do-analista/ler-da-meta",
+    "mes-do-analista/consolidado",
+    "como-ler-o-relatorio/redes",
+    "administracao/meta",
+    "perguntas-frequentes"
+  ],
+  "atalhos": [
+    {
+      "rotulo": "Perguntas frequentes",
+      "slug": "perguntas-frequentes"
+    },
+    {
+      "rotulo": "Glossário",
+      "slug": "glossario"
+    },
+    {
+      "rotulo": "Boas práticas",
+      "slug": "boas-praticas"
+    }
+  ],
+  "legal": [
+    {
+      "rotulo": "Termos de Uso",
+      "slug": "termos"
+    },
+    {
+      "rotulo": "Política de Privacidade",
+      "slug": "privacidade"
+    }
+  ],
+  "sinonimos": [
+    [
+      "relatório",
+      "book",
+      "relatório mensal"
+    ],
+    [
+      "seguidores",
+      "audiência",
+      "inscritos"
+    ],
+    [
+      "engajamento",
+      "interação",
+      "taxa de engajamento"
+    ],
+    [
+      "publicação",
+      "post",
+      "conteúdo"
+    ],
+    [
+      "cópia de segurança",
+      "backup"
+    ],
+    [
+      "super-administrador",
+      "administrador",
+      "admin"
+    ],
+    [
+      "ligar",
+      "conectar",
+      "autorizar"
+    ],
+    [
+      "planilha",
+      "importar",
+      "xlsx"
+    ],
+    [
+      "cliente",
+      "organização atendida"
+    ],
+    [
+      "imprensa",
+      "clipping",
+      "matérias"
+    ]
+  ]
+}

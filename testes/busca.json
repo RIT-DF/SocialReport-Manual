@@ -1,0 +1,8 @@
+[
+  { "termo": "ler da meta", "espera": "/mes-do-analista/ler-da-meta/", "ate": 3, "porque": "tarefa do analista com o nome da busca" },
+  { "termo": "backup", "espera": "/copias-de-seguranca/", "ate": 3, "porque": "sinônimo backup = cópia de segurança" },
+  { "termo": "copia de seguranca", "espera": "/copias-de-seguranca/", "ate": 3, "porque": "sem acento acha a página" },
+  { "termo": "taxa de engajamento", "espera": "/como-ler-o-relatorio/redes/", "ate": 5, "porque": "o capítulo das redes explica a taxa de engajamento" },
+  { "termo": "politica de privacidade", "espera": "/privacidade/", "ate": 3, "porque": "texto legal vigente, sem acento" },
+  { "termo": "youtube", "espera": "/administracao/youtube-linkedin/", "ate": 5, "porque": "ligação do YouTube é do administrador" }
+]
